@@ -1,3 +1,6 @@
 1. [Home](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/)
 2. [Installation](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Installation)
 3. [Usage](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Usage)
+4. [Available Settings](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings)
+   1. [Global Preferences](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings#global-preferences)
+   2. [Project-scope Preferences](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings#project-scope-preferences)
