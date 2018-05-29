@@ -18,7 +18,7 @@ Currently, there is no option to prevent this once the plug-in is started. Howev
 From that time on, Discord won't be notified anymore by Eclipse IDE. In order to re-activate Rich Presence, follow the steps above and check _Eclipse Discord Integration_ again.
 
 <div align="center">
-  <img alt="Example of Rich Presence Integration" src="https://github.com/KazeJiyu/fr.kazejiyu.io/blob/master/repos/eclipse-discord-integration/startup-and-shutdown.jpg"/>
+  <img alt="Screenshot of the Startup and Shutdown page" src="https://github.com/KazeJiyu/fr.kazejiyu.io/blob/master/repos/eclipse-discord-integration/startup-and-shutdown.jpg"/>
   <sub><p>Startup and Shutdown <i>page in Eclipse Preferences</i></p></sub>
 </div>
 
