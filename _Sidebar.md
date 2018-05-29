@@ -4,3 +4,4 @@
 4. [Available Settings](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings)
    1. [Global Preferences](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings#global-preferences)
    2. [Project-scope Preferences](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Available-Settings#project-scope-preferences)
+5. [Extend Discord Rich Presence](https://github.com/KazeJiyu/eclipse-discord-integration/wiki/Extend-Discord-Rich-Presence)
