@@ -1,5 +1,3 @@
-# Installation 
-
 The plug-in can be installed from the following update site:
 
 - [https://dl.bintray.com/kazejiyu/eclipse-discord-integration/updates/](https://dl.bintray.com/kazejiyu/eclipse-discord-integration/updates/)
