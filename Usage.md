@@ -10,8 +10,8 @@ Once the plug-in is installed, Discord Rich Presence is automatically started on
 
 Currently, there is no option to prevent this once the plug-in is started. However, it is possible to deactivate it: this way, the plug-in won't be launched at Eclipse startup. To this end:
 
-1. Open Eclipse Preferences (`Help` > `Preferences`)
-2. Open the _Startup and Shutdown_ page (`Window` > `Startup and Shutdown`)
+1. Open Eclipse Preferences (`Window` > `Preferences`)
+2. Open the _Startup and Shutdown_ page (`General` > `Startup and Shutdown`)
 3. Uncheck _Discord Rich Presence for Eclipse IDE_
 4. Reboot Eclipse IDE
 
