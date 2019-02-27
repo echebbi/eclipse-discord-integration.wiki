@@ -6,9 +6,16 @@ Work as usual: open files, modify it, and see how Discord automatically updates 
 
 ## Deactivate Discord Rich Presence
 
-Once the plug-in is installed, Discord Rich Presence is automatically started on Eclipse startup. As a result, Discord displays **Playing Eclipse IDE** as a status message as soon as Eclipse is opened. This behavior may not be desirable.
+Once the plug-in is installed, Discord Rich Presence is automatically started on Eclipse startup. As a result, Discord displays **Playing Eclipse IDE** as a status message as soon as Eclipse IDE is opened. This behavior may not be desirable but can be easily deactivated.
 
-Currently, there is no option to prevent this once the plug-in is started. However, it is possible to deactivate it: this way, the plug-in won't be launched at Eclipse startup. To this end:
+1. Open Eclipse Preferences (`Window` > `Preferences`)
+2. Open the plug-in's page (`Discord Rich Presence`)
+3. Uncheck _Activate Rich Presence Integration_
+4. Click on _Apply_
+
+### Saving startup time
+
+The drawback of the previous option is that the plug-in is still started at Eclipse IDE startup, which may have some impacts on startup time. If you don't use the plug-in very often or if Discord is usually closed then it could be relevant to prevent the plug-in from starting. To this end:
 
 1. Open Eclipse Preferences (`Window` > `Preferences`)
 2. Open the _Startup and Shutdown_ page (`General` > `Startup and Shutdown`)
