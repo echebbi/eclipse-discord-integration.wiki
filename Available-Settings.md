@@ -8,7 +8,7 @@ Global Preferences are applied for any project located in Eclipse workspace. To 
 2. Open the `Discord Rich Presence` page
 
 <div align="center">
-  <img alt="Screenshot of the Discord Rich Presence page" src="https://github.com/KazeJiyu/fr.kazejiyu.io/blob/master/repos/eclipse-discord-integration/global-preferences.jpg"/>
+  <img alt="Screenshot of the Discord Rich Presence page" src="https://github.com/echebbi/fr.echebbi.io/blob/master/repos/eclipse-discord-integration/global-preferences.jpg"/>
   <sub><p>Discord Rich Presence <i>page in Eclipse Preferences</i></p></sub>
 </div>
 
@@ -22,7 +22,7 @@ Sometimes, one may want information about a personal project not to be displayed
 2. Open the `Discord Rich Presence` page
 
 <div align="center">
-  <img alt="Screenshot of the Discord Rich Presence page" src="https://github.com/KazeJiyu/fr.kazejiyu.io/blob/master/repos/eclipse-discord-integration/project-preferences.jpg"/>
+  <img alt="Screenshot of the Discord Rich Presence page" src="https://github.com/echebbi/fr.echebbi.io/blob/master/repos/eclipse-discord-integration/project-preferences.jpg"/>
   <sub><p>Discord Rich Presence <i>page in project Properties</i></p></sub>
 </div>
 
